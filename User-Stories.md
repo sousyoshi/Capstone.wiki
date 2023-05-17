@@ -66,7 +66,7 @@
 
 * As a logged in user, I want to be able to delete my movies by clicking a Delete button associated with the movie anywhere that movie appears.
   * When I'm on the `/movies`, `/movies/:id`, or `/users/:id/movies` pages:
-    * I can click "Delete" to permanently delete a movie I have posted.
+    * I can click "Delete" to open modal with 'Confirm Delete' button to permanently delete a movie I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
